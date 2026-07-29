@@ -1,0 +1,27 @@
+pkgbase = typst-ide
+	pkgdesc = A modern Typst editor, with an intuitive writing experience
+	pkgver = 1.2.7
+	pkgrel = 1
+	url = https://github.com/gnoooo/typst-ide
+	arch = x86_64
+	license = GPL-3.0-only
+	makedepends = cargo
+	makedepends = nodejs
+	makedepends = npm
+	makedepends = pkg-config
+	depends = cairo
+	depends = desktop-file-utils
+	depends = gdk-pixbuf2
+	depends = glib2
+	depends = gtk3
+	depends = hicolor-icon-theme
+	depends = libsoup3
+	depends = pango
+	depends = webkit2gtk-4.1
+	options = !strip
+	source = https://github.com/gnoooo/typst-ide/archive/v1.2.7.tar.gz
+	source = typst-ide.desktop
+	sha256sums = 85e1020ed8051be58ee552d6ddcd69d8c080a3fcfe8598b885c50aa0d907bdad
+	sha256sums = 7ec1d69c04771e07bfe10a7eac7ddca1083806b9a6c157d030c0e22348e6ac40
+
+pkgname = typst-ide
