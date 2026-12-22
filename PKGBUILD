@@ -1,7 +1,7 @@
 # Maintainer: MicLeh <micleh at proton dot me>
 
 pkgname=typst-ide
-pkgver=1.2.7
+pkgver=1.10.0
 pkgrel=1
 pkgdesc='A modern Typst editor, with an intuitive writing experience'
 arch=('x86_64')
@@ -29,7 +29,7 @@ options=('!strip')
 
 source=("${url}/archive/v${pkgver}.tar.gz"
         "typst-ide.desktop")
-sha256sums=('85e1020ed8051be58ee552d6ddcd69d8c080a3fcfe8598b885c50aa0d907bdad'
+sha256sums=('0408eedefe9aaa52d3188995e6455354073a4e5468159cde90ed43ea5f052110'
             '7ec1d69c04771e07bfe10a7eac7ddca1083806b9a6c157d030c0e22348e6ac40')
 
 build() {
